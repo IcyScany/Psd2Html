@@ -1,0 +1,10 @@
+function reposition() {
+  var width = document.body.clientWidth || document.documentElement.clientWidth;
+  var ratioW = width / {{width}}; // 宽度自适应
+  if (ratioW > 1) {
+    ratioW = 1;
+  }
+  document.getElementsByTagName('html')[0].style.fontSize = 100 * ratioW + 'px';
+}
+reposition();
+window.onresize = reposition;
